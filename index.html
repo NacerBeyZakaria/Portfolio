@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nacer Bey Abderrahmane Zakaria — AI Engineering Student & Full Stack Developer. Portfolio showcasing projects, skills, and experience." />
+  <meta name="keywords" content="AI, Full Stack, Developer, Portfolio, Python, JavaScript, Machine Learning" />
+  <meta name="author" content="Nacer Bey Abderrahmane Zakaria" />
+  <title>Nacer Bey Abderrahmane Zakaria · AI Engineer & Full Stack Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       LOADING SCREEN
+  ═══════════════════════════════════════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">H</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <span class="loader-text">Initializing…</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <header id="header" role="banner">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Haman — home">H<span class="logo-dot">.</span></a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="assets/cv/Contact.pdf" download class="btn btn-sm btn-outline" aria-label="Download CV">
+        Download CV
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="hero" class="hero" aria-label="Introduction">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+          <p class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for opportunities
+          </p>
+
+          <h1 class="hero-title">
+            Hi, I'm
+            <span class="name-gradient">Nacer Bey<br>Abderrahmane<br>Zakaria</span>
+          </h1>
+
+          <p class="hero-desc">
+            AI Engineering student at USTHB, building intelligent systems and full-stack web applications. Passionate about machine learning, elegant code, and solving real-world problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              View Projects
+            </a>
+            <a href="assets/cv/Contact.pdf" download class="btn btn-ghost">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download CV
+            </a>
+          </div>
+
+          <div class="hero-social">
+            <a href="https://github.com/NacerBeyZakaria" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/abderrahmane-zakaria-nacer-bey-496886317/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="mailto:nacerbeyzakaria19@gmail.com" aria-label="Send email" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+
+          <!-- SVG connector lines drawn behind everything -->
+          <svg class="chip-connectors" viewBox="0 0 560 520" xmlns="http://www.w3.org/2000/svg">
+            <!-- Python  top-right -->
+            <line x1="310" y1="130" x2="280" y2="175" stroke="rgba(108,99,255,0.35)" stroke-width="1" stroke-dasharray="4 4"/>
+            <circle cx="310" cy="130" r="4" fill="#6C63FF"/>
+            <!-- C/C++/C# right -->
+            <line x1="410" y1="230" x2="356" y2="255" stroke="rgba(108,99,255,0.35)" stroke-width="1" stroke-dasharray="4 4"/>
+            <circle cx="412" cy="230" r="4" fill="#6C63FF"/>
+            <!-- Java  bottom-right -->
+            <line x1="390" y1="355" x2="340" y2="330" stroke="rgba(108,99,255,0.35)" stroke-width="1" stroke-dasharray="4 4"/>
+            <circle cx="390" cy="357" r="4" fill="#6C63FF"/>
+            <!-- Game Dev  bottom -->
+            <line x1="280" y1="420" x2="280" y2="370" stroke="rgba(108,99,255,0.35)" stroke-width="1" stroke-dasharray="4 4"/>
+            <circle cx="280" cy="422" r="4" fill="#6C63FF"/>
+            <!-- Web Dev  left -->
+            <line x1="148" y1="330" x2="204" y2="305" stroke="rgba(108,99,255,0.35)" stroke-width="1" stroke-dasharray="4 4"/>
+            <circle cx="146" cy="330" r="4" fill="#6C63FF"/>
+            <!-- AI/ML  top-left -->
+            <line x1="148" y1="220" x2="204" y2="250" stroke="rgba(108,99,255,0.35)" stroke-width="1" stroke-dasharray="4 4"/>
+            <circle cx="146" cy="218" r="4" fill="#6C63FF"/>
+          </svg>
+
+          <!-- Profile ring -->
+          <div class="profile-ring">
+            <div class="profile-img">
+              <!-- Teal/indigo gradient avatar -->
+              <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="avatarBg" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#1a2a4a"/>
+                    <stop offset="100%" stop-color="#0d1526"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="100" cy="100" r="100" fill="url(#avatarBg)"/>
+                <!-- Head -->
+                <circle cx="100" cy="72" r="30" fill="#6C63FF" opacity="0.85"/>
+                <!-- Body -->
+                <ellipse cx="100" cy="148" rx="46" ry="32" fill="#6C63FF" opacity="0.6"/>
+              </svg>
+            </div>
+            <!-- Outer glow orbit (cyan) -->
+            <div class="orbit orbit-1">
+              <div class="orbit-dot"></div>
+            </div>
+            <!-- Dashed outer orbit -->
+            <div class="orbit orbit-2">
+              <div class="orbit-dot"></div>
+            </div>
+          </div>
+
+          <!-- 6 Tech chips with inline SVG icons -->
+          <!-- Python — top right -->
+          <div class="chip chip-python">
+            <span class="chip-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C9.2 2 8 3.1 8 5v2h4v1H5.5C3.6 8 2 9.6 2 12s1.6 4 3.5 4H7v-2.5c0-2 1-3 3-3h4c1.8 0 3-1.2 3-3V5c0-1.9-1.2-3-5-3zm-1.5 2a1 1 0 110 2 1 1 0 010-2z" fill="#FFD43B"/><path d="M12 22c2.8 0 4-1.1 4-3v-2h-4v-1h6.5c1.9 0 3.5-1.6 3.5-4s-1.6-4-3.5-4H17v2.5c0 2-1 3-3 3H10c-1.8 0-3 1.2-3 3v3c0 1.9 1.2 3 5 3zm1.5-2a1 1 0 110-2 1 1 0 010 2z" fill="#4584B6"/></svg>
+            </span>
+            <span>Python</span>
+          </div>
+
+          <!-- C/C++/C# — right -->
+          <div class="chip chip-cpp">
+            <span class="chip-icon">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#00599C"/><text x="12" y="16" text-anchor="middle" font-size="9" font-weight="bold" fill="white" font-family="monospace">C</text></svg>
+            </span>
+            <span>C/C++/C#</span>
+          </div>
+
+          <!-- Java — bottom right -->
+          <div class="chip chip-java">
+            <span class="chip-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M8.5 17.5s-.8.5.6.6c1.6.2 2.5.2 4.3-.2 0 0 .5.3 1.1.5-4 1.7-9-.1-6-1z" fill="#EA2D2E"/><path d="M8 15.4s-.9.7.9.8c2.5.3 4.5.3 6.3-.4 0 0 .3.3.8.5-5.6 1.6-11.8.1-8-1z" fill="#EA2D2E"/><path d="M13.5 11c1.6 1.9.3 3.5.3 3.5S16.9 12.7 15 11c-1.7-1.6-.3-2.4 3.3-4.8-3.6 2-5.6 3.2-4.8 4.8z" fill="#EA2D2E"/><path d="M19 19.5s.6.5-.7.9c-2.4.7-10 .9-12.1 0-.8-.3.7-.8.7-.8s-.8-.5-1.8-.3c-2.5.6 13.3 1.3 13.9.2z" fill="#EA2D2E"/></svg>
+            </span>
+            <span>Java</span>
+          </div>
+
+          <!-- Game Dev — bottom -->
+          <div class="chip chip-gamedev">
+            <span class="chip-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="4"/><line x1="8" y1="12" x2="12" y2="12"/><line x1="10" y1="10" x2="10" y2="14"/><circle cx="16" cy="11" r="1" fill="#A78BFA" stroke="none"/><circle cx="18" cy="13" r="1" fill="#A78BFA" stroke="none"/></svg>
+            </span>
+            <span>Game Dev</span>
+          </div>
+
+          <!-- Web Dev — left -->
+          <div class="chip chip-webdev">
+            <span class="chip-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <span>Web Dev</span>
+          </div>
+
+          <!-- AI/ML — left -->
+          <div class="chip chip-aiml">
+            <span class="chip-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="1.8"><path d="M12 2a4 4 0 014 4v1a4 4 0 01-8 0V6a4 4 0 014-4z"/><path d="M4 20v-1a8 8 0 0116 0v1"/><circle cx="12" cy="12" r="2" fill="#22D3EE" stroke="none"/></svg>
+            </span>
+            <span>AI/ML</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <div class="scroll-line"></div>
+        <span>scroll</span>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="about" class="section about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Who I am</p>
+          <h2 id="about-heading" class="section-title">About <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <p class="about-lead">
+              I'm an AI Engineering student at USTHB (University of Science and Technology Houari Boumediene), Algeria — building at the intersection of machine learning, software engineering, and human-centered design.
+            </p>
+            <p>
+              My journey started with a curiosity for how computers think. That led me down a path of algorithms, neural networks, and backend systems. Today I build full-stack applications that feel intelligent — from the database to the interface.
+            </p>
+            <p>
+              When I'm not coding, I'm exploring new research papers, contributing to open-source projects, or experimenting with generative AI tools. I believe great software is as much about craft as it is about logic.
+            </p>
+
+            <div class="about-meta">
+              <div class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                <div>
+                  <strong>USTHB University</strong>
+                  <span>AI Engineering · 2023 – Present</span>
+                </div>
+              </div>
+              <div class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <strong>Algiers, Algeria</strong>
+                  <span>GMT+1</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-cards reveal">
+            <div class="info-card glass">
+              <div class="info-card-icon">🎯</div>
+              <h3>Career Goal</h3>
+              <p>Build AI-powered products that solve real problems at scale — from predictive systems to intelligent interfaces.</p>
+            </div>
+            <div class="info-card glass">
+              <div class="info-card-icon">🔬</div>
+              <h3>Research Interests</h3>
+              <p>Deep learning, NLP, computer vision, and the engineering challenges of deploying ML models to production.</p>
+            </div>
+            <div class="info-card glass">
+              <div class="info-card-icon">🛠️</div>
+              <h3>Current Focus</h3>
+              <p>Full-stack development with a Python/Node.js backend, building robust APIs and intuitive user interfaces.</p>
+            </div>
+            <div class="info-card glass">
+              <div class="info-card-icon">⚡</div>
+              <h3>Philosophy</h3>
+              <p>Clean code is not a luxury — it's respect for the next developer (often future me).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         STATISTICS SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="section stats" aria-labelledby="stats-heading">
+      <div class="container">
+        <h2 id="stats-heading" class="sr-only">Statistics</h2>
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <span class="stat-number" data-target="25">0</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-number" data-target="20">0</span>
+            <span class="stat-label">Technologies Used</span>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-number" data-target="30">0</span>
+            <span class="stat-label">GitHub Repositories</span>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-label">Years of Coding</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         SKILLS SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="skills" class="section skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">What I work with</p>
+          <h2 id="skills-heading" class="section-title">Skills & <span class="gradient-text">Stack</span></h2>
+        </div>
+
+        <div class="skills-bento">
+
+          <!-- Frontend -->
+          <div class="skill-group glass reveal">
+            <div class="skill-group-header">
+              <span class="skill-group-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <h3>Frontend</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li class="skill-item">
+                <span class="skill-name">HTML5</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="95"></div>
+                </div>
+                <span class="skill-pct">95%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">CSS3</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="90"></div>
+                </div>
+                <span class="skill-pct">90%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">JavaScript</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="88"></div>
+                </div>
+                <span class="skill-pct">88%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Responsive Design</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="92"></div>
+                </div>
+                <span class="skill-pct">92%</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-group glass reveal">
+            <div class="skill-group-header">
+              <span class="skill-group-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </span>
+              <h3>Backend</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li class="skill-item">
+                <span class="skill-name">PHP</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="85"></div>
+                </div>
+                <span class="skill-pct">85%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Laravel</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="83" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="83"></div>
+                </div>
+                <span class="skill-pct">83%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Node.js</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="75"></div>
+                </div>
+                <span class="skill-pct">75%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Express.js</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="70"></div>
+                </div>
+                <span class="skill-pct">70%</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Databases -->
+          <div class="skill-group glass reveal">
+            <div class="skill-group-header">
+              <span class="skill-group-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              </span>
+              <h3>Databases</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li class="skill-item">
+                <span class="skill-name">MySQL</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="82"></div>
+                </div>
+                <span class="skill-pct">82%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Oracle</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="80"></div>
+                </div>
+                <span class="skill-pct">80%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">MongoDB</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="50"></div>
+                </div>
+                <span class="skill-pct">50%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">PostgreSQL</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="30"></div>
+                </div>
+                <span class="skill-pct">30%</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Languages -->
+          <div class="skill-group glass reveal">
+            <div class="skill-group-header">
+              <span class="skill-group-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </span>
+              <h3>Languages</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li class="skill-item">
+                <span class="skill-name">Python</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="90"></div>
+                </div>
+                <span class="skill-pct">90%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">C</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="90"></div>
+                </div>
+                <span class="skill-pct">90%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">Java</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="74" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="74"></div>
+                </div>
+                <span class="skill-pct">74%</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-name">C#</span>
+                <div class="skill-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" data-width="50"></div>
+                </div>
+                <span class="skill-pct">50%</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-group skill-group--wide glass reveal">
+            <div class="skill-group-header">
+              <span class="skill-group-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+              </span>
+              <h3>Tools & DevOps</h3>
+            </div>
+            <div class="tools-grid" role="list">
+              <div class="tool-badge" role="listitem">Git</div>
+              <div class="tool-badge" role="listitem">GitHub</div>
+              <div class="tool-badge" role="listitem">Unity</div>
+              <div class="tool-badge" role="listitem">Blender</div>
+              <div class="tool-badge" role="listitem">VirtualBox</div>
+              <div class="tool-badge" role="listitem">Linux</div>
+              <div class="tool-badge" role="listitem">Cisco Packet Tracer</div>
+              <div class="tool-badge" role="listitem">VS Code</div>
+              <div class="tool-badge" role="listitem">IntelliJ IDEA</div>
+              <div class="tool-badge" role="listitem">Figma</div>
+              <div class="tool-badge" role="listitem">Jupyter</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         PROJECTS SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="projects" class="section projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">What I've built</p>
+          <h2 id="projects-heading" class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        </div>
+
+        <!-- ─────────────────────────────────
+             FEATURED PROJECTS (highlight strip)
+        ─────────────────────────────────── -->
+        <div class="featured-grid">
+
+          <!-- Featured 1 — Advanced Wordle -->
+          <article class="project-card project-card--featured glass reveal" aria-label="Advanced Wordle, featured project">
+            <div class="project-img" style="background: linear-gradient(135deg, #6C63FF22, #00D4FF22);" aria-hidden="true">
+              <span class="featured-badge">★ Featured</span>
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none"><rect x="10" y="20" width="14" height="14" rx="3" fill="#6C63FF"/><rect x="28" y="20" width="14" height="14" rx="3" fill="#6C63FF" opacity=".6"/><rect x="46" y="20" width="14" height="14" rx="3" fill="#00D4FF"/><rect x="10" y="38" width="14" height="14" rx="3" fill="#00D4FF" opacity=".6"/><rect x="28" y="38" width="14" height="14" rx="3" fill="#6C63FF"/><rect x="46" y="38" width="14" height="14" rx="3" fill="#6C63FF" opacity=".6"/><rect x="19" y="56" width="14" height="14" rx="3" fill="#00D4FF" opacity=".6"/><rect x="37" y="56" width="14" height="14" rx="3" fill="#6C63FF" opacity=".4"/></svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Web App</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Advanced Wordle</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A full-stack Wordle clone with seven word categories, daily rotation, streaks, leaderboards, user authentication, hard mode, and a rank/badge system.</p>
+              <ul class="project-features">
+                <li>Multi-category daily word rotation</li>
+                <li>Streaks, leaderboards & badge system</li>
+                <li>Full user authentication</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/advanced-wordle" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_wordle-webdevelopment-fullstackdeveloper-activity-7468616844157956096-sHIs?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+                <a href="https://advanced-wordle.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 2 — GestiClasses -->
+          <article class="project-card project-card--featured glass reveal" aria-label="GestiClasses, featured project">
+            <div class="project-img" style="background: linear-gradient(135deg, #6366F122, #06B6D422);" aria-hidden="true">
+              <span class="featured-badge">★ Featured</span>
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <rect x="12" y="16" width="56" height="44" rx="4" stroke="#6366F1" stroke-width="2"/>
+                  <line x1="12" y1="28" x2="68" y2="28" stroke="#6366F1" stroke-width="2"/>
+                  <circle cx="22" cy="22" r="2" fill="#06B6D4"/>
+                  <circle cx="30" cy="22" r="2" fill="#06B6D4" opacity=".6"/>
+                  <rect x="20" y="36" width="14" height="10" rx="2" fill="#6366F1" opacity=".5"/>
+                  <rect x="38" y="36" width="14" height="10" rx="2" fill="#06B6D4" opacity=".5"/>
+                  <rect x="20" y="50" width="32" height="4" rx="2" fill="#6366F1" opacity=".3"/>
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Web App</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">GestiClasses</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A modern academic management platform simplifying school administration — letting admins, teachers, and students manage classes, schedules, attendance, grades, and resources through an intuitive dashboard.</p>
+              <ul class="project-features">
+                <li>Role-based authentication (admin/teacher/student)</li>
+                <li>Attendance & grade management</li>
+                <li>Modern academic dashboard</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>Laravel</span><span>PHP</span><span>MySQL</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/GestiClasses" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_laravel-php-mysql-ugcPost-7473739224178159616-ajfy/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 3 — PGTM-USTHB -->
+          <article class="project-card project-card--featured glass reveal" aria-label="PGTM-USTHB, featured project">
+            <div class="project-img" style="background: linear-gradient(135deg, #FF6B6B22, #FF8E5322);" aria-hidden="true">
+              <span class="featured-badge">★ Featured</span>
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none"><rect x="18" y="14" width="28" height="36" rx="3" stroke="#FF6B6B" stroke-width="2"/><rect x="22" y="22" width="20" height="2.5" rx="1" fill="#FF6B6B" opacity=".6"/><rect x="22" y="28" width="16" height="2.5" rx="1" fill="#FF6B6B" opacity=".4"/><rect x="22" y="34" width="18" height="2.5" rx="1" fill="#FF6B6B" opacity=".4"/><circle cx="54" cy="54" r="12" stroke="#FF8E53" stroke-width="2"/><path d="M51 54l2 2 4-4" stroke="#FF8E53" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Platform</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">PGTM-USTHB Thesis Platform</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A web platform for managing thesis submissions, approvals, and supervision at USTHB. Supports student, supervisor, and admin roles with document workflows.</p>
+              <ul class="project-features">
+                <li>Multi-role thesis workflow</li>
+                <li>Document submission & approval</li>
+                <li>Supervisor assignment system</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>C#</span><span>Firebase</span><span>MySQL</span><span>WPF</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/PGTM-USTHB" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_usthb-pgtm-csharp-activity-7337555483005706243-vjrL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 4 — FIFA World Cup 2026 -->
+          <article class="project-card project-card--featured glass reveal" aria-label="FIFA World Cup 2026 Tracker, featured project">
+            <div class="project-img" style="background: linear-gradient(135deg, #00D4FF22, #00FF9422);" aria-hidden="true">
+              <span class="featured-badge">★ Featured</span>
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="26" stroke="#00D4FF" stroke-width="2.5"/><path d="M40 14v52M14 40h52" stroke="#00D4FF" stroke-width="1.5" opacity=".4"/><path d="M20 22c5 4 10 6 20 6s15-2 20-6M20 58c5-4 10-6 20-6s15 2 20 6" stroke="#00D4FF" stroke-width="1.5" opacity=".4"/></svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Desktop App</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">FIFA World Cup 2026 Tracker</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A PyQt6 desktop application for tracking World Cup 2026 matches in real-time — live scores, venues, standings, and match events via the football-data.org API.</p>
+              <ul class="project-features">
+                <li>Real-time live scores & standings</li>
+                <li>Timezone-aware match scheduling</li>
+                <li>PDF export & desktop notifications</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>Python</span><span>PyQt6</span><span>REST API</span><span>SQLite</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/World_Cup_2026" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_python-pyqt6-sqlite-activity-7471323753885454336-ytBF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- ─────────────────────────────────
+             ALL PROJECTS (filterable grid)
+        ─────────────────────────────────── -->
+        <div class="all-projects-header reveal">
+          <h3 class="all-projects-title">All <span class="gradient-text">Projects</span></h3>
+          <p class="all-projects-sub">The complete archive — filter by category to explore.</p>
+        </div>
+
+        <!-- Filter controls -->
+        <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Applications</button>
+          <button class="filter-btn" data-filter="desktop" role="tab" aria-selected="false">Desktop Applications</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">Artificial Intelligence</button>
+          <button class="filter-btn" data-filter="security" role="tab" aria-selected="false">Cybersecurity</button>
+          <button class="filter-btn" data-filter="game" role="tab" aria-selected="false">Game Development</button>
+          <button class="filter-btn" data-filter="platform" role="tab" aria-selected="false">Platform</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card glass reveal" data-category="web" aria-label="Advanced Wordle Web App project">
+            <div class="project-img" style="background: linear-gradient(135deg, #6C63FF22, #00D4FF22);" aria-hidden="true">
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none"><rect x="10" y="20" width="14" height="14" rx="3" fill="#6C63FF"/><rect x="28" y="20" width="14" height="14" rx="3" fill="#6C63FF" opacity=".6"/><rect x="46" y="20" width="14" height="14" rx="3" fill="#00D4FF"/><rect x="10" y="38" width="14" height="14" rx="3" fill="#00D4FF" opacity=".6"/><rect x="28" y="38" width="14" height="14" rx="3" fill="#6C63FF"/><rect x="46" y="38" width="14" height="14" rx="3" fill="#6C63FF" opacity=".6"/><rect x="19" y="56" width="14" height="14" rx="3" fill="#00D4FF" opacity=".6"/><rect x="37" y="56" width="14" height="14" rx="3" fill="#6C63FF" opacity=".4"/></svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Web App</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Advanced Wordle</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A full-stack Wordle clone with seven word categories, daily rotation, streaks, leaderboards, user authentication, hard mode, and a rank/badge system.</p>
+              <ul class="project-features">
+                <li>Multi-category daily word rotation</li>
+                <li>Streaks, leaderboards & badge system</li>
+                <li>Full user authentication</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/advanced-wordle" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_wordle-webdevelopment-fullstackdeveloper-activity-7468616844157956096-sHIs?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+                <a href="https://advanced-wordle.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass reveal" data-category="desktop" aria-label="FIFA World Cup 2026 Tracker project">
+            <div class="project-img" style="background: linear-gradient(135deg, #00D4FF22, #00FF9422);" aria-hidden="true">
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="26" stroke="#00D4FF" stroke-width="2.5"/><path d="M40 14v52M14 40h52" stroke="#00D4FF" stroke-width="1.5" opacity=".4"/><path d="M20 22c5 4 10 6 20 6s15-2 20-6M20 58c5-4 10-6 20-6s15 2 20 6" stroke="#00D4FF" stroke-width="1.5" opacity=".4"/></svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Desktop App</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">FIFA World Cup 2026 Tracker</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A PyQt6 desktop application for tracking World Cup 2026 matches in real-time — live scores, venues, standings, and match events via the football-data.org API.</p>
+              <ul class="project-features">
+                <li>Real-time live scores & standings</li>
+                <li>Timezone-aware match scheduling</li>
+                <li>PDF export & desktop notifications</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>Python</span><span>PyQt6</span><span>REST API</span><span>SQLite</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/World_Cup_2026" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_python-pyqt6-sqlite-activity-7471323753885454336-ytBF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass reveal" data-category="platform" aria-label="Thesis Management Platform project">
+            <div class="project-img" style="background: linear-gradient(135deg, #FF6B6B22, #FF8E5322);" aria-hidden="true">
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none"><rect x="18" y="14" width="28" height="36" rx="3" stroke="#FF6B6B" stroke-width="2"/><rect x="22" y="22" width="20" height="2.5" rx="1" fill="#FF6B6B" opacity=".6"/><rect x="22" y="28" width="16" height="2.5" rx="1" fill="#FF6B6B" opacity=".4"/><rect x="22" y="34" width="18" height="2.5" rx="1" fill="#FF6B6B" opacity=".4"/><circle cx="54" cy="54" r="12" stroke="#FF8E53" stroke-width="2"/><path d="M51 54l2 2 4-4" stroke="#FF8E53" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Platform</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">PGTM-USTHB Thesis Platform</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A web platform for managing thesis submissions, approvals, and supervision at USTHB. Supports student, supervisor, and admin roles with document workflows.</p>
+              <ul class="project-features">
+                <li>Multi-role thesis workflow</li>
+                <li>Document submission & approval</li>
+                <li>Supervisor assignment system</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>C#</span><span>Firebase</span><span>MySQL</span><span>WPF</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/PGTM-USTHB" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_usthb-pgtm-csharp-activity-7337555483005706243-vjrL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass reveal" data-category="desktop" aria-label="Weather Application project">
+            <div class="project-img" style="background: linear-gradient(135deg, #4ECDC422, #44CF6C22);" aria-hidden="true">
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none"><circle cx="36" cy="30" r="12" stroke="#4ECDC4" stroke-width="2"/><path d="M24 50h32a10 10 0 000-20H54a16 16 0 10-30 0" stroke="#44CF6C" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Desktop App</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Weather Application</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A real-time weather dashboard with geolocation, 5-day forecasts, animated weather icons, and city search powered by the OpenWeatherMap API.</p>
+              <ul class="project-features">
+                <li>Geolocation & 5-day forecasts</li>
+                <li>Animated weather icons</li>
+                <li>City search with live API data</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>Python</span><span>HTML</span><span>CSS</span><span>OpenWeather API</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/Weather_App" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_python-weatherapp-desktopapps-activity-7392254094679199744-L-ok?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 — GestiClasses -->
+          <article class="project-card glass reveal" data-category="web" aria-label="GestiClasses Web Application project">
+            <div class="project-img" style="background: linear-gradient(135deg, #6366F122, #06B6D422);" aria-hidden="true">
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <rect x="12" y="16" width="56" height="44" rx="4" stroke="#6366F1" stroke-width="2"/>
+                  <line x1="12" y1="28" x2="68" y2="28" stroke="#6366F1" stroke-width="2"/>
+                  <circle cx="22" cy="22" r="2" fill="#06B6D4"/>
+                  <circle cx="30" cy="22" r="2" fill="#06B6D4" opacity=".6"/>
+                  <rect x="20" y="36" width="14" height="10" rx="2" fill="#6366F1" opacity=".5"/>
+                  <rect x="38" y="36" width="14" height="10" rx="2" fill="#06B6D4" opacity=".5"/>
+                  <rect x="20" y="50" width="32" height="4" rx="2" fill="#6366F1" opacity=".3"/>
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Web App</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">GestiClasses</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A modern academic management platform simplifying school administration — letting admins, teachers, and students manage classes, schedules, attendance, grades, and resources through an intuitive dashboard.</p>
+              <ul class="project-features">
+                <li>Role-based authentication (admin/teacher/student)</li>
+                <li>Attendance & grade management</li>
+                <li>Modern academic dashboard</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>Laravel</span><span>PHP</span><span>MySQL</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/GestiClasses" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_laravel-php-mysql-ugcPost-7473739224178159616-ajfy/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 — Library Manager -->
+          <article class="project-card glass reveal" data-category="desktop" aria-label="Library Manager Desktop Application project">
+            <div class="project-img" style="background: linear-gradient(135deg, #F59E0B22, #84CC1622);" aria-hidden="true">
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <path d="M16 18c4-3 12-3 16 0v44c-4-3-12-3-16 0V18z" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M48 18c4-3 12-3 16 0v44c-4-3-12-3-16 0V18z" stroke="#84CC16" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M32 18c4-3 12-3 16 0v44c-4-3-12-3-16 0V18z" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round" opacity=".5"/>
+                  <line x1="21" y1="26" x2="27" y2="26" stroke="#F59E0B" stroke-width="1.5" opacity=".6"/>
+                  <line x1="53" y1="26" x2="59" y2="26" stroke="#84CC16" stroke-width="1.5" opacity=".6"/>
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Desktop App</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Library Manager</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A desktop application streamlining library operations — efficient management of books, members, borrowing records, and returns through a user-friendly graphical interface.</p>
+              <ul class="project-features">
+                <li>Book & member management</li>
+                <li>Borrow / return tracking system</li>
+                <li>Local SQLite database integration</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>Python</span><span>PyQt5</span><span>SQLite</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/Library-Manager" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_java-javafx-softwareengineering-activity-7420524868321902592-mShl?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7 — Encryption App -->
+          <article class="project-card glass reveal" data-category="security" aria-label="Encryption App Cybersecurity project">
+            <div class="project-img" style="background: linear-gradient(135deg, #10B98122, #0EA5E922);" aria-hidden="true">
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <rect x="22" y="36" width="36" height="28" rx="4" stroke="#10B981" stroke-width="2"/>
+                  <path d="M30 36V26a10 10 0 0120 0v10" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="40" cy="48" r="4" fill="#10B981" opacity=".7"/>
+                  <line x1="40" y1="52" x2="40" y2="58" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Cybersecurity</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Encryption App</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A desktop application focused on data security and cryptography. Allows users to encrypt and decrypt text using various encryption techniques through a simple, intuitive graphical interface.</p>
+              <ul class="project-features">
+                <li>Text encryption & decryption</li>
+                <li>Secure data handling</li>
+                <li>Educational cryptography concepts</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>Python</span><span>PyQt5</span><span>Cryptography</span><span>Cybersecurity</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/Encryption_App" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317/encryption-app" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8 — AI Project -->
+          <article class="project-card glass reveal" data-category="ai" aria-label="AI Project, Artificial Intelligence project">
+            <div class="project-img" style="background: linear-gradient(135deg, #8B5CF622, #EC489922);" aria-hidden="true">
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <circle cx="40" cy="40" r="6" fill="#8B5CF6"/>
+                  <circle cx="20" cy="24" r="4" fill="#8B5CF6" opacity=".6"/>
+                  <circle cx="60" cy="24" r="4" fill="#EC4899" opacity=".6"/>
+                  <circle cx="20" cy="56" r="4" fill="#EC4899" opacity=".6"/>
+                  <circle cx="60" cy="56" r="4" fill="#8B5CF6" opacity=".6"/>
+                  <line x1="40" y1="40" x2="20" y2="24" stroke="#8B5CF6" stroke-width="1.5" opacity=".5"/>
+                  <line x1="40" y1="40" x2="60" y2="24" stroke="#EC4899" stroke-width="1.5" opacity=".5"/>
+                  <line x1="40" y1="40" x2="20" y2="56" stroke="#EC4899" stroke-width="1.5" opacity=".5"/>
+                  <line x1="40" y1="40" x2="60" y2="56" stroke="#8B5CF6" stroke-width="1.5" opacity=".5"/>
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">AI</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">AI Project</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">An Artificial Intelligence project developed as part of university coursework, demonstrating intelligent algorithms, problem-solving techniques, and AI concepts applied to practical scenarios.</p>
+              <ul class="project-features">
+                <li>AI algorithms & intelligent decision making</li>
+                <li>Data analysis & processing</li>
+                <li>Academic machine learning concepts</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>Python</span><span>AI</span><span>Machine Learning</span><span>Data Analysis</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/Projet_AI" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_machinelearning-deeplearning-artificialintelligence-activity-7419486307028148225-EVNH?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 9 — Mario USTHB -->
+          <article class="project-card glass reveal" data-category="game" aria-label="Mario USTHB Game Development project">
+            <div class="project-img" style="background: linear-gradient(135deg, #EF444422, #F59E0B22);" aria-hidden="true">
+              <div class="project-img-placeholder">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <rect x="8" y="58" width="64" height="8" fill="#F59E0B" opacity=".5"/>
+                  <rect x="18" y="44" width="16" height="14" rx="2" fill="#EF4444" opacity=".7"/>
+                  <rect x="46" y="36" width="16" height="22" rx="2" fill="#EF4444" opacity=".5"/>
+                  <circle cx="26" cy="32" r="8" fill="#F59E0B" opacity=".8"/>
+                  <rect x="22" y="22" width="8" height="6" rx="1" fill="#EF4444"/>
+                  <circle cx="60" cy="20" r="5" fill="#F59E0B" opacity=".4"/>
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <span class="project-tag">Game Dev</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Mario USTHB</h3>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="project-desc">A 3D platformer game inspired by the classic Mario franchise, developed as an academic project. Features player movement, obstacle navigation, level exploration, interactive gameplay mechanics, and custom 3D assets.</p>
+              <ul class="project-features">
+                <li>3D platformer with custom controls</li>
+                <li>Custom 3D assets built in Blender</li>
+                <li>Interactive obstacles & level design</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span>C#</span><span>Unity</span><span>Blender</span><span>3D Game Dev</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/NacerBeyZakaria/Mario_USTHB" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  Code
+                </a>
+                <a href="https://www.linkedin.com/posts/abderrahmane-zakaria-nacer-bey-496886317_gamedev-unity3d-usthb-activity-7429244303006298112-i9yT?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBlwzIB-AHP3juSfzF5GOADy2i9D218Miw" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin" title="View LinkedIn Project Post" aria-label="View LinkedIn project post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                  Post
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         RESUME SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="resume" class="section resume-section" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">My background</p>
+          <h2 id="resume-heading" class="section-title">Resume & <span class="gradient-text">Timeline</span></h2>
+        </div>
+
+        <div class="resume-grid">
+
+          <!-- Timeline columns -->
+          <div class="resume-col reveal">
+            <h3 class="resume-col-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Education
+            </h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                  <span class="timeline-date">2023 – Present</span>
+                  <h4>AI Engineering</h4>
+                  <p>USTHB — University of Science and Technology Houari Boumediene, Algiers</p>
+                  <div class="timeline-tags"><span>Machine Learning</span><span>Deep Learning</span><span>Algorithms</span></div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                  <span class="timeline-date">2020 – 2023</span>
+                  <h4>Mathematics Baccalaureate</h4>
+                  <p>Mohammed Boudiaf High School, Algiers — Mathematics specialization, distinction.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-col reveal">
+            <h3 class="resume-col-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+              Experience
+            </h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                  <span class="timeline-date">2025 – 2026</span>
+                  <h4>School Of AI Member</h4>
+                  <p>Building custom web applications and APIs for clients across various industries.</p>
+                  <div class="timeline-tags"><span>AI Camp</span><span>Python</span><span>Team Working</span></div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                  <span class="timeline-date">2023</span>
+                  <h4>Personal Software Development Projects</h4>
+                  <p>Contributing to AI and developer tooling open-source projects on GitHub.</p>
+                  <div class="timeline-tags"><span>Python</span><span>Web Dev</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Certifications -->
+        <div class="certs-section reveal">
+          <h3 class="resume-col-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            Certifications
+          </h3>
+          <div class="certs-grid">
+           
+            <div class="cert-card glass">
+              <div class="cert-icon" aria-hidden="true">🤖</div>
+              <div>
+                <strong>AI Camp 2025 – Participant Certificate</strong>
+                <span>School of AI Algiers · 2025</span>
+              </div>
+            </div>
+           
+          </div>
+        </div>
+
+        <!-- Download CTA -->
+        <div class="resume-download reveal">
+          <div class="glass resume-download-inner">
+            <p>Get the full picture — download my resume as a PDF.</p>
+            <a href="assets/cv/Contact.pdf" download class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Full CV
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT SECTION
+    ═══════════════════════════════════════════ -->
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Let's connect</p>
+          <h2 id="contact-heading" class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+          <p class="section-desc">Available for internships, collaborations, and interesting projects. Don't hesitate to reach out.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="mailto:nacerbeyzakaria19@example.com" class="contact-card glass reveal" aria-label="Send email to haman@example.com">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">nacerbeyzakaria19@example.com</span>
+            </div>
+            <div class="contact-arrow" aria-hidden="true">→</div>
+          </a>
+
+        
+
+          <div class="contact-card glass reveal" aria-label="Location: Algiers, Algeria">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Algiers, Algeria</span>
+            </div>
+            <div class="contact-arrow" aria-hidden="true">→</div>
+          </div>
+
+          <a href="https://www.linkedin.com/in/abderrahmane-zakaria-nacer-bey-496886317/" target="_blank" rel="noopener noreferrer" class="contact-card glass reveal" aria-label="LinkedIn profile">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/Abderrahmane Zakaria Nacer Bey</span>
+            </div>
+            <div class="contact-arrow" aria-hidden="true">→</div>
+          </a>
+
+          <a href="https://github.com/NacerBeyZakaria" target="_blank" rel="noopener noreferrer" class="contact-card glass reveal" aria-label="GitHub profile">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/NacerBeyZakaria</span>
+            </div>
+            <div class="contact-arrow" aria-hidden="true">→</div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" aria-label="Back to top">H<span class="logo-dot">.</span></a>
+          <p>AI Engineering Student & Full Stack Developer based in Algiers, Algeria. Building the future, one commit at a time.</p>
+          <div class="footer-social">
+            <a href="https://github.com/NacerBeyZakaria" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/abderrahmane-zakaria-nacer-bey-496886317/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4 class="footer-nav-title">Quick Links</h4>
+          <ul role="list">
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-projects">
+          <h4 class="footer-nav-title">Featured Projects</h4>
+          <ul role="list">
+            <li><a href="https://advanced-wordle.onrender.com" target="_blank" rel="noopener noreferrer">Advanced Wordle</a></li>
+            <li><a href="https://github.com/NacerBeyZakaria/World_Cup_2026" target="_blank" rel="noopener noreferrer">World Cup 2026 Tracker</a></li>
+            <li><a href="https://github.com/NacerBeyZakaria/PGTM-USTHB" target="_blank" rel="noopener noreferrer">PGTM-USTHB</a></li>
+            <li><a href="https://github.com/NacerBeyZakaria/GestiClasses" target="_blank" rel="noopener noreferrer">GestiClasses</a></li>
+            <li><a href="https://github.com/NacerBeyZakaria/Mario_USTHB" target="_blank" rel="noopener noreferrer">Mario USTHB</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Haman. Crafted with precision.</p>
+        <a href="#hero" class="footer-totop" aria-label="Back to top">↑ Top</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Scroll back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Main Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
